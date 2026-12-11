@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <title>BEN 10 — The Omnitrix Experience</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' rx='4' fill='%230b1f12' stroke='%2339ff14' stroke-width='1.5'/%3E%3Cpolygon points='5,5 21,5 14.5,13 21,21 5,21 11.5,13' fill='%2339ff14'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500&family=Manrope:wght@300;400;500;600&family=Shippori+Mincho:wght@500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css?v=11" />
+</head>
+<body>
+  <!-- Initial Page Loading Animation (KAGE #ld) -->
+  <div id="ld" aria-hidden="true">
+    <div class="ldk">10</div>
+    <div class="ldn"><i></i></div>
+  </div>
+
+  <!-- Atmospheric Particles & Cosmic Dust Canvas (KAGE #fx) -->
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <!-- Fixed Minimal Header Navigation (KAGE #hd) -->
+  <header id="hd">
+    <a class="logo" href="#hero" data-go="hero" aria-label="BEN 10 home">
+      <svg viewBox="0 0 26 26" aria-hidden="true">
+        <rect width="26" height="26" rx="4" fill="#0b1f12" stroke="#39ff14" stroke-width="1.4" />
+        <polygon points="5,5 21,5 14.5,13 21,21 5,21 11.5,13" fill="#39ff14" />
+      </svg>
+      <span>
+        <b>BEN 10</b>
+        <small>The Omnitrix Experience</small>
+      </span>
+    </a>
+
+    <div class="hd-controls">
+      <nav aria-label="Primary Navigation">
+        <a href="#hero" data-go="hero">Omnitrix</a>
+        <a href="#alien-database" data-go="alien-database">Alien Database</a>
+        <a href="#transformations" data-go="transformations">Transformations</a>
+        <a href="#powers" data-go="powers">Powers</a>
+        <a href="#beyond" data-go="beyond">Beyond</a>
+      </nav>
+      <button type="button" id="snd" class="lb" aria-pressed="false">Sound off</button>
+      <button type="button" id="bg" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+        <i></i><i></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Full-Screen Overlay Menu (KAGE #menu) -->
+  <div id="menu" aria-hidden="true">
+    <a href="#hero" data-go="hero"><span>00</span>Omnitrix</a>
+    <a href="#alien-database" data-go="alien-database"><span>01</span>Alien Database</a>
+    <a href="#transformations" data-go="transformations"><span>02</span>Transformations</a>
+    <a href="#powers" data-go="powers"><span>03</span>Powers</a>
+    <a href="#beyond" data-go="beyond"><span>04</span>Beyond</a>
+  </div>
+
+  <!-- Vertical Progress Rail (KAGE #rail) -->
+  <div id="rail" aria-hidden="true">
+    <i></i>
+    <s style="top: 0"></s>
+    <s style="top: 25%"></s>
+    <s style="top: 50%"></s>
+    <s style="top: 75%"></s>
+    <s style="top: 100%"></s>
+  </div>
+
+  <!-- Custom Cursor, Ambient Glow & Interactive Lightbox (KAGE #cur, #glow, #lb2) -->
+  <div id="cur" aria-hidden="true"></div>
+  <div id="glow" aria-hidden="true"></div>
+  <div id="lb2" role="dialog" aria-modal="true" aria-label="Alien inspection view">
+    <img src="assets/images/stinkfly.jpg" alt="" />
+    <p></p>
+    <small class="lb-hint">Click anywhere or press Escape to close</small>
+  </div>
+
+  <!-- Virtual Smooth Scroll Page Wrapper (KAGE #page) -->
+  <main id="page">
+    <!-- CHAPTER 00 — THE OMNITRIX (KAGE #hero) -->
+    <section id="hero">
+      <div class="stage">
+        <!-- Layered Parallax Depth Atmosphere -->
+        <div class="ly" id="l-sky" aria-hidden="true"></div>
+        <div class="ly" id="l-moon" aria-hidden="true"></div>
+        <div class="ly" id="l-mtn" aria-hidden="true"></div>
+        <div class="ly" id="l-tpl" aria-hidden="true">
+          <img
+            class="hero-omnitrix-img"
+            src="assets/images/ben10-hero.jpg?v=6"
+            alt="Ben Tennyson about to activate his glowing green Omnitrix"
+          />
+        </div>
+        <div class="ly" id="l-tor" aria-hidden="true"></div>
+        <div class="ly" id="l-fog" aria-hidden="true"></div>
+
+        <!-- Giant Hero Display Typography -->
+        <h1 class="word" aria-label="BEN 10">
+          <span style="--i: 0">B</span><span style="--i: 1">E</span><span style="--i: 2">N</span><span class="word-gap" style="--i: 3">&nbsp;</span><span style="--i: 4">1</span><span style="--i: 5">0</span>
+        </h1>
+
+        <div class="ly" id="l-grs" aria-hidden="true"></div>
+
+        <!-- Left Chapter Narrative Block -->
+        <div class="hc">
+          <div class="lb" style="--i: 0"><b>●</b> Chapter 00 — The Omnitrix</div>
+          <h2 style="--i: 1">One watch. Infinite possibilities.</h2>
+          <p style="--i: 2">
+            A universe of transformations. A power beyond imagination. The adventure begins with the Omnitrix.
+          </p>
+        </div>
+
+        <!-- Right Vertical Tagline -->
+        <div class="jp" aria-hidden="true">THE OMNITRIX EXPERIENCE</div>
+
+        <!-- Bottom-Right Chapter Preview Card -->
+        <a class="thumb" href="#alien-database" data-go="alien-database" data-h>
+          <div>
+            <img src="assets/images/diamondhead.jpg" alt="Diamondhead Petrosapien preview" />
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3l12 7-12 7z" /></svg>
+          </div>
+          <small>01 — Alien Database<br />Diamondhead</small>
+        </a>
+
+        <!-- Bottom-Left Scroll Indicator & Chapter Selectors -->
+        <div class="bt">
+          <div class="lb">Scroll to enter <i></i></div>
+          <ol>
+            <li>
+              <a href="#alien-database" data-go="alien-database" data-h><span class="bt-mark" aria-hidden="true"></span>01</a>
+            </li>
+            <li>
+              <a href="#transformations" data-go="transformations" data-h><span class="bt-mark" aria-hidden="true"></span>02</a>
+            </li>
+            <li>
+              <a href="#powers" data-go="powers" data-h><span class="bt-mark" aria-hidden="true"></span>03</a>
+            </li>
+            <li>
+              <a href="#beyond" data-go="beyond" data-h><span class="bt-mark" aria-hidden="true"></span>04</a>
+            </li>
+          </ol>
+        </div>
+
+        <div class="veil" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 01 — ALIEN DATABASE (DIAMONDHEAD — Cyan & Turquoise Atmosphere) -->
+    <section id="alien-database" class="ch-cyan">
+      <div class="kj" data-s=".25" aria-hidden="true">01</div>
+      <div class="bgw" data-s="-.16">
+        <img
+          src="assets/images/diamondhead.jpg"
+          alt="Diamondhead Petrosapien crystalline guardian from Petropia"
+        />
+        <img
+          class="lit"
+          src="assets/images/diamondhead.jpg"
+          alt=""
+          aria-hidden="true"
+          style="opacity: 0"
+        />
+      </div>
+      <div class="shade" aria-hidden="true"></div>
+      <div class="fadeT" aria-hidden="true"></div>
+      <div class="fadeB" aria-hidden="true"></div>
+
+      <div class="in2">
+        <div class="t1">
+          <div>
+            <div class="lb rv"><b>●</b> Chapter 01 — Alien Database</div>
+            <h2 class="h rv gl" style="--d: .1">DIAMONDHEAD</h2>
+            <p class="meta-spec rv" style="--d: .18">
+              SPECIES: PETROSAPIEN &nbsp;·&nbsp; HOMEWORLD: PETROPIA
+            </p>
+          </div>
+          <div>
+            <p class="rv">
+              Forged from living crystalline silicate on the shattered world of Petropia, Diamondhead stands as one of the Omnitrix's unbreakable pillars. Through instantaneous crystal generation and precision crystal manipulation, every fractured surface becomes razor weaponry, shields, or structural armor.
+            </p>
+            <p class="rv" style="--d: .1">
+              Engineered for extreme survival, his Petrosapien physiology delivers extraordinary high durability against kinetic impact alongside near-perfect energy reflection—bending lasers and hostile blasts back through emerald-cyan refraction.
+            </p>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="rv"><b data-n="4" data-z="2">04</b><span>Core abilities</span></div>
+          <div class="rv" style="--d: .1"><b data-n="10" data-z="2">10</b><span>Original forms</span></div>
+          <div class="rv" style="--d: .2"><b data-n="1" data-z="2">01</b><span>Petrosapien DNA</span></div>
+          <div class="rv" style="--d: .3"><b>∞</b><span>Energy reflection</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 02 — ALIEN TRANSFORMATIONS (#transformations · Goop, Stinkfly & Four Arms) -->
+    <section id="transformations" class="ch-lime">
+      <div class="kj" data-s=".25" aria-hidden="true">02</div>
+      <div class="gh">
+        <div>
+          <div class="lb rv"><b>02</b> — Alien Transformations</div>
+          <h2 class="h rv gl" style="--d: .1">ALIEN FORMS</h2>
+        </div>
+        <p class="rv" style="--d: .2">
+          Polymorph, Lepidopterran, and Tetramand DNA unlocked. Select any Omnitrix dossier court to inspect Goop, Stinkfly, and Four Arms.
+        </p>
+      </div>
+
+      <div class="bento">
+        <div class="cw" data-s=".04">
+          <a
+            class="card card-goop"
+            data-h
+            href="#powers"
+            data-caption="GOOP · POLYMORPH (DNA SAMPLE 26) — SHAPE SHIFTING · ACID AND TOXIN RESISTANCE · LIQUID BODY MANIPULATION"
+          >
+            <img
+              src="assets/images/goop.jpg"
+              alt="Goop Polymorph glowing green liquid body beneath anti-gravity projector"
+            />
+            <em>↗</em>
+            <div class="cp">
+              <div>
+                <h3>GOOP</h3>
+                <small>Polymorph · Shape shifting · Liquid manipulation</small>
+              </div>
+              <i>01 / 03</i>
+            </div>
+          </a>
+        </div>
+
+        <div class="cw" style="--d: .15" data-s=".1">
+          <a
+            class="card card-stinkfly"
+            data-h
+            href="#powers"
+            data-caption="STINKFLY · LEPIDOPTERRAN (LEPIDOPTERRA) — FLIGHT · TOXIC GAS · ENHANCED MOBILITY · SONIC SCREECH"
+          >
+            <img
+              src="assets/images/stinkfly.jpg"
+              alt="Stinkfly Lepidopterran airborne in green and yellow mist"
+            />
+            <em>↗</em>
+            <div class="cp">
+              <div>
+                <h3>STINKFLY</h3>
+                <small>Lepidopterran · Lepidopterra · Flight · Toxic gas · Mobility · Sonic screech</small>
+              </div>
+              <i>02 / 03</i>
+            </div>
+          </a>
+        </div>
+
+        <div class="cw" style="--d: .3" data-s=".16">
+          <a
+            class="card card-fourarms"
+            data-h
+            href="#powers"
+            data-caption="FOUR ARMS · TETRAMAND (KHOROS) — ULTIMATE STRENGTH · FOUR-ARMED COMBAT · POWER UNLEASHED"
+          >
+            <img
+              src="assets/images/four-arms.jpg"
+              alt="Four Arms Tetramand flexing all four red arms in battle stance"
+            />
+            <em>↗</em>
+            <div class="cp">
+              <div>
+                <h3>FOUR ARMS</h3>
+                <small>Tetramand · Ultimate strength · Power unleashed</small>
+              </div>
+              <i>03 / 03</i>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 03 — ELEMENTAL POWER (HEATBLAST — Orange & Red Atmosphere) -->
+    <section id="powers" class="ch-fire">
+      <div class="kj" data-s=".25" aria-hidden="true">03</div>
+      <div class="bgw" data-s="-.14">
+        <img
+          src="assets/images/heatblast.jpg"
+          alt="Heatblast Pyronite ablaze in solar orange and red plasma"
+        />
+      </div>
+      <div class="shade" aria-hidden="true"></div>
+      <div class="fadeT" aria-hidden="true"></div>
+      <div class="fadeB" aria-hidden="true"></div>
+
+      <div class="in2">
+        <div class="lb rv"><b>●</b> Chapter 03 — Elemental Power</div>
+        <h2 class="h rv gl" style="--d: .1">HEATBLAST</h2>
+        <p class="meta-spec rv" style="--d: .18">
+          SPECIES: PYRONITE &nbsp;·&nbsp; HOMEWORLD: PYROS
+        </p>
+      </div>
+
+      <div class="cards3 in2 rv">
+        <article data-h>
+          <h4>Fire Manipulation <span>PYROS</span></h4>
+          <p>Precision fire manipulation and intense heat generation sculpted directly from living Pyronite plasma.</p>
+          <small>ABILITY 01 · HEAT GENERATION</small>
+        </article>
+        <article data-h>
+          <h4>Fire Projection <span>PYRONITE</span></h4>
+          <p>Explosive solar blasts, superheated torrents, and sustained thermal propulsion from the first transformation.</p>
+          <small>ABILITY 02 · SOLAR BLAST</small>
+        </article>
+        <article data-h>
+          <h4>Energy Absorption <span>CORE</span></h4>
+          <p>Rapid energy absorption that draws surrounding heat and open flames inward to amplify Omnitrix output.</p>
+          <small>ABILITY 03 · THERMAL DRAIN</small>
+        </article>
+      </div>
+    </section>
+
+    <!-- CHAPTER 04 — VELOCITY AND COSMIC POWER (XLR8 Blue + ALIEN X Cosmic Ending) -->
+    <section id="beyond" class="ch-cosmic">
+      <div class="bgw" data-s="-.12">
+        <img
+          src="assets/images/alien-x.jpg"
+          alt="Alien X Celestialsapien standing amid cosmic galaxies and glowing emerald energy"
+        />
+      </div>
+      <div class="shade" aria-hidden="true"></div>
+      <div class="fadeT" aria-hidden="true"></div>
+
+      <div class="vt" data-s=".05" aria-hidden="true">Beyond</div>
+
+      <!-- XLR8 Kinetic Velocity Layer (Blue Aura) -->
+      <figure class="sil" aria-label="XLR8 Kineceleran from Kinet">
+        <img
+          src="assets/images/xlr8.jpg"
+          alt="XLR8 Kineceleran sprinting at supersonic blue velocity"
+        />
+        <figcaption class="sil-meta">
+          <b>XLR8</b>
+          <span>Kineceleran · Kinet · Super speed · Enhanced reflexes · Rapid movement</span>
+        </figcaption>
+      </figure>
+
+      <div class="ac">
+        <div class="lb rv"><b>●</b> Chapter 04 — Velocity and Cosmic Power</div>
+        <h2 class="h rv gl" style="--d: .1; margin-top: 18px; max-width: 11em">
+          IT'S HERO TIME.
+        </h2>
+        <p class="rv" style="--d: .15">
+          From XLR8 of Kinet — mastering super speed, enhanced reflexes, and rapid movement — to Alien X, the Celestialsapien commanding reality manipulation, time manipulation, and cosmic-level power. Every transformation waits behind a single turn of the dial.
+        </p>
+        <a class="cta rv" data-h href="#hero" data-go="hero" style="--d: .25">
+          Activate Omnitrix <span>↗</span>
+        </a>
+      </div>
+
+      <footer class="ft">
+        <div class="mq">
+          <span>One watch.</span>
+          <span>Infinite possibilities.</span>
+          <span>Ten aliens.</span>
+          <span>It's hero time.</span>
+          <span>One watch.</span>
+          <span>Infinite possibilities.</span>
+          <span>Ten aliens.</span>
+          <span>It's hero time.</span>
+        </div>
+        <small>
+          <span>BEN 10 — The Omnitrix Experience</span>
+          <span>OMNITRIX // 10</span>
+        </small>
+      </footer>
+    </section>
+  </main>
+
+  <!-- User Audio Track (plays up to 20s when toggled via Sound button) -->
+  <audio id="bgm" preload="auto" playsinline>
+    <source src="assets/audio/ben_10.mp4" type="audio/mp4" />
+  </audio>
+
+  <script src="script.js?v=11"></script>
+</body>
+</html>
